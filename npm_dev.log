@@ -1,0 +1,572 @@
+
+> brutalist-portfolio@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1200ms
+○ Compiling / ...
+ GET / 200 in 5.7s (compile: 5.3s, render: 406ms)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for find_context_file (TaskId 72939))
+
+Caused by:
+    0: Looking up data for TaskId 72939 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000011.sst
+    3: No such file or directory (os error 2)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for ResolveResult::is_unresolvable (TaskId 73133))
+
+Caused by:
+    0: Looking up data for TaskId 73133 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000012.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 73169))
+
+Caused by:
+    0: Looking up data for TaskId 73169 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 73239))
+
+Caused by:
+    0: Looking up data for TaskId 73239 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ResolveResult::is_unresolvable (TaskId 73243))
+
+Caused by:
+    0: Looking up data for TaskId 73243 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 73253))
+
+Caused by:
+    0: Looking up data for TaskId 73253 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ResolveResult::is_unresolvable (TaskId 73291))
+
+Caused by:
+    0: Looking up data for TaskId 73291 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for <ModuleAssetContext as AssetContext>::process_resolve_result (TaskId 73398))
+
+Caused by:
+    0: Looking up data for TaskId 73398 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000013.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::request_pattern (TaskId 73428))
+
+Caused by:
+    0: Looking up data for TaskId 73428 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for <FileSystemPath as ValueToString>::to_string (TaskId 73524))
+
+Caused by:
+    0: Looking up data for TaskId 73524 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for Request::query (TaskId 73591))
+
+Caused by:
+    0: Looking up data for TaskId 73591 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000013.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for request_to_string (TaskId 73598))
+
+Caused by:
+    0: Looking up data for TaskId 73598 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 73656))
+
+Caused by:
+    0: Looking up data for TaskId 73656 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for request_to_string (TaskId 73766))
+
+Caused by:
+    0: Looking up data for TaskId 73766 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000011.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for request_to_string (TaskId 73771))
+
+Caused by:
+    0: Looking up data for TaskId 73771 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ResolveResult::with_replaced_request_key_pattern (TaskId 73823))
+
+Caused by:
+    0: Looking up data for TaskId 73823 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 73825))
+
+Caused by:
+    0: Looking up data for TaskId 73825 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for request_to_string (TaskId 73840))
+
+Caused by:
+    0: Looking up data for TaskId 73840 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for request_to_string (TaskId 73958))
+
+Caused by:
+    0: Looking up data for TaskId 73958 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for Request::query (TaskId 73990))
+
+Caused by:
+    0: Looking up data for TaskId 73990 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000011.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 74009))
+
+Caused by:
+    0: Looking up data for TaskId 74009 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 74067))
+
+Caused by:
+    0: Looking up data for TaskId 74067 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for request_to_string (TaskId 74100))
+
+Caused by:
+    0: Looking up data for TaskId 74100 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for <FileSystemPath as ValueToString>::to_string (TaskId 74156))
+
+Caused by:
+    0: Looking up data for TaskId 74156 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for <ModuleAssetContext as AssetContext>::process_resolve_result (TaskId 74163))
+
+Caused by:
+    0: Looking up data for TaskId 74163 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ModuleBatch::new (TaskId 74246))
+
+Caused by:
+    0: Looking up data for TaskId 74246 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 74315))
+
+Caused by:
+    0: Looking up data for TaskId 74315 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for <FileSystemPath as ValueToString>::to_string (TaskId 74378))
+
+Caused by:
+    0: Looking up data for TaskId 74378 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for find_self_reference (TaskId 74408))
+
+Caused by:
+    0: Looking up data for TaskId 74408 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000013.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for <FileSystemPath as ValueToString>::to_string (TaskId 74487))
+
+Caused by:
+    0: Looking up data for TaskId 74487 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for ResolveResult::with_replaced_request_key_pattern (TaskId 74498))
+
+Caused by:
+    0: Looking up data for TaskId 74498 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000012.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for Request::query (TaskId 74510))
+
+Caused by:
+    0: Looking up data for TaskId 74510 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ResolveResult::with_replaced_request_key_pattern (TaskId 74614))
+
+Caused by:
+    0: Looking up data for TaskId 74614 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ResolveResult::is_unresolvable (TaskId 74691))
+
+Caused by:
+    0: Looking up data for TaskId 74691 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ModuleResolveResult::primary_modules (TaskId 74717))
+
+Caused by:
+    0: Looking up data for TaskId 74717 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for <ModuleAssetContext as AssetContext>::process_resolve_result (TaskId 74839))
+
+Caused by:
+    0: Looking up data for TaskId 74839 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000011.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ModuleResolveResult::primary_modules (TaskId 74921))
+
+Caused by:
+    0: Looking up data for TaskId 74921 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for PatternMapping::resolve_request (TaskId 74973))
+
+Caused by:
+    0: Looking up data for TaskId 74973 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ModuleResolveResult::primary_modules (TaskId 75014))
+
+Caused by:
+    0: Looking up data for TaskId 75014 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for ModuleResolveResult::primary_modules (TaskId 75072))
+
+Caused by:
+    0: Looking up data for TaskId 75072 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000013.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ModuleResolveResult::primary_modules (TaskId 75110))
+
+Caused by:
+    0: Looking up data for TaskId 75110 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ReferencedAsset::from_resolve_result (TaskId 75150))
+
+Caused by:
+    0: Looking up data for TaskId 75150 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ResolveResult::is_unresolvable (TaskId 75230))
+
+Caused by:
+    0: Looking up data for TaskId 75230 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for ModuleResolveResult::primary_modules (TaskId 75249))
+
+Caused by:
+    0: Looking up data for TaskId 75249 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000012.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for ModuleResolveResult::primary_modules (TaskId 75251))
+
+Caused by:
+    0: Looking up data for TaskId 75251 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000014.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for <ModuleAssetContext as AssetContext>::process_resolve_result (TaskId 75357))
+
+Caused by:
+    0: Looking up data for TaskId 75357 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for PlainIssue::from_issue (TaskId 75367))
+
+Caused by:
+    0: Looking up data for TaskId 75367 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for <FileSystemPath as ValueToString>::to_string (TaskId 75394))
+
+Caused by:
+    0: Looking up data for TaskId 75394 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000012.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for find_package (TaskId 75407))
+
+Caused by:
+    0: Looking up data for TaskId 75407 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for find_self_reference (TaskId 75422))
+
+Caused by:
+    0: Looking up data for TaskId 75422 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for <FileSystemPath as ValueToString>::to_string (TaskId 75450))
+
+Caused by:
+    0: Looking up data for TaskId 75450 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ReferencedAsset::from_resolve_result (TaskId 75473))
+
+Caused by:
+    0: Looking up data for TaskId 75473 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for <FileSystemPath as ValueToString>::to_string (TaskId 75517))
+
+Caused by:
+    0: Looking up data for TaskId 75517 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000012.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ReferencedAsset::from_resolve_result (TaskId 75711))
+
+Caused by:
+    0: Looking up data for TaskId 75711 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for ModuleResolveResult::primary_modules (TaskId 75735))
+
+Caused by:
+    0: Looking up data for TaskId 75735 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000011.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ReferencedAsset::from_resolve_result (TaskId 75806))
+
+Caused by:
+    0: Looking up data for TaskId 75806 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5670) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ReferencedAsset::from_resolve_result (TaskId 75825))
+
+Caused by:
+    0: Looking up data for TaskId 75825 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5861) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for EcmascriptChunkItemContent::new (TaskId 75898))
+
+Caused by:
+    0: Looking up data for TaskId 75898 from database failed
+    1: Unable to open static sorted file referenced from 00000028.meta
+    2: Unable to open static sorted file 00000024.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5605) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Data for ReferencedAsset::from_resolve_result (TaskId 75950))
+
+Caused by:
+    0: Looking up data for TaskId 75950 from database failed
+    1: Unable to open static sorted file referenced from 00000022.meta
+    2: Unable to open static sorted file 00000013.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ReferencedAsset::from_resolve_result (TaskId 75991))
+
+Caused by:
+    0: Looking up data for TaskId 75991 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+
+thread 'tokio-runtime-worker' (5863) panicked at /build/turbopack/crates/turbo-tasks-backend/src/backend/operation/mod.rs:156:17:
+Failed to restore task data (corrupted database or bug): Meta for ReferencedAsset::from_resolve_result (TaskId 76046))
+
+Caused by:
+    0: Looking up data for TaskId 76046 from database failed
+    1: Unable to open static sorted file referenced from 00000020.meta
+    2: Unable to open static sorted file 00000015.sst
+    3: No such file or directory (os error 2)
+Error: Turbopack build failed with 1 errors:
+./
+Error: Next.js inferred your workspace root, but it may not be correct.
+    We couldn't find the Next.js package (next/package.json) from the project directory: /app/brutalist-portfolio
+     To fix this, set turbopack.root in your Next.js config, or ensure the Next.js package is resolvable from this directory.
+    Note: For security and performance reasons, files outside of the project directory will not be compiled.
+    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+
+    at ignore-listed frames
+[?25h

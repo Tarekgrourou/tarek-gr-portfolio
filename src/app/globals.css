@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-pitch: #000000;
+  --color-paper: #ffffff;
+  --color-concrete: #f2f2f2;
+
+  /* Fonts */
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-eb-garamond);
+  --font-inter-tight: var(--font-inter-tight);
+
+  /* Border Radius */
+  --border-radius-DEFAULT: 0px;
+  --border-radius-sm: 0px;
+  --border-radius-md: 0px;
+  --border-radius-lg: 0px;
+  --border-radius-xl: 0px;
+  --border-radius-2xl: 0px;
+  --border-radius-3xl: 0px;
+  --border-radius-full: 0px;
+}
+
+body {
+    @apply bg-paper text-pitch font-serif text-lg leading-loose;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    @apply font-inter-tight uppercase font-bold tracking-tighter;
+}
+
+header,
+main,
+section,
+article,
+footer,
+aside,
+nav {
+    @apply border border-solid border-pitch;
+}
