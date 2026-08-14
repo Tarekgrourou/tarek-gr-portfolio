@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syntera App Screens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1F3AD1;
+      --primary-deep: #0E1B4D;
+      --secondary: #32C896;
+      --secondary-light: #C9EFE2;
+      --accent-metal: #A8B2C0;
+      --metal-gradient: linear-gradient(135deg, #9AA5B4, #E8ECF1, #B0BAC6);
+      --black: #0B0B0C;
+      --white: #FFFFFF;
+      --neutral-100: #F5F6F8;
+      --neutral-200: #E3E6EB;
+      --neutral-400: #B4BBC6;
+      --neutral-600: #6C7480;
+      --neutral-800: #2A2E36;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: var(--neutral-100);
+      font-family: 'Inter', sans-serif;
+      padding: 40px;
+      display: flex;
+      gap: 40px;
+      overflow-x: auto;
+      align-items: flex-start;
+      color: var(--black);
+    }
+
+    .screen-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .screen {
+      width: 393px;
+      height: 852px;
+      background-color: var(--white);
+      border: 1px solid var(--neutral-200);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .screen.bg-primary {
+      background-color: var(--primary);
+    }
+
+    .screen-caption {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: var(--neutral-600);
+    }
+
+    .status-bar {
+      height: 44px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 24px;
+      font-size: 13px;
+      font-weight: 500;
+      flex-shrink: 0;
+      z-index: 10;
+    }
+    .status-bar-white {
+      color: var(--white);
+    }
+
+    .status-icons {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .bottom-tab-bar {
+      height: 83px;
+      background-color: var(--white);
+      border-top: 1px solid var(--neutral-200);
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      padding-top: 12px;
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      z-index: 10;
+    }
+
+    .tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      color: var(--neutral-400);
+      font-size: 11px;
+    }
+
+    .tab.active {
+      color: var(--primary);
+    }
+
+    .tab svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .screen-content {
+      flex: 1;
+      overflow-y: auto;
+      background-color: var(--neutral-100);
+      padding: 24px 16px 100px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .screen-content.white-bg {
+      background-color: var(--white);
+    }
+
+    /* Typography */
+    h1, .heading {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: -0.5px;
+    }
+
+    .numeric-large {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 56px;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .body-text {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .label {
+      font-size: 13px;
+    }
+
+    .data-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--neutral-600);
+    }
+
+    /* Components */
+    .card {
+      background-color: var(--white);
+      border: 1px solid var(--neutral-200);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .card-dark {
+      background-color: var(--primary-deep);
+      border: none;
+      color: var(--white);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      padding: 16px;
+      font-size: 15px;
+      font-weight: 500;
+      width: 100%;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    /* SVG Utilities */
+    .ring-track {
+      stroke: var(--neutral-200);
+      fill: none;
+      stroke-width: 6;
+    }
+    .ring-dark-track {
+      stroke: rgba(255,255,255,0.1);
+      fill: none;
+      stroke-width: 6;
+    }
+    .ring-progress {
+      fill: none;
+      stroke-width: 6;
+      stroke-linecap: round;
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+    .stroke-green { stroke: var(--secondary); }
+    .stroke-blue { stroke: var(--primary); }
+
+    /* Screen 0: Splash */
+    .splash-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      position: relative;
+    }
+    .splash-marks {
+      width: 44px;
+      height: 44px;
+      margin-bottom: 28px;
+    }
+    .splash-logo {
+      height: 40px;
+    }
+
+    /* Screen 1: Dashboard */
+    .dash-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .dash-greeting {
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .profile-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .hero-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px 20px;
+      position: relative;
+    }
+    .hero-ring-container {
+      position: relative;
+      width: 160px;
+      height: 160px;
+      margin-bottom: 16px;
+    }
+    .hero-score {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .indicator {
+      background-color: rgba(50, 200, 150, 0.15);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 4px;
+      margin-top: 12px;
+    }
+
+    .grid-2x2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .mini-ring-card {
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .mini-ring {
+      width: 48px;
+      height: 48px;
+      position: relative;
+    }
+    .mini-ring-score {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--primary-deep);
+    }
+    .mini-ring-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--neutral-800);
+    }
+
+    .list-row {
+      display: flex;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--neutral-200);
+    }
+    .list-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .list-row:first-child {
+      padding-top: 0;
+    }
+    .checkbox-circle {
+      width: 20px;
+      height: 20px;
+      border: 1px solid var(--accent-metal);
+      border-radius: 50%;
+      margin-right: 12px;
+    }
+    .checkbox-checked {
+      border-color: var(--primary);
+      background-color: var(--primary);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .list-content {
+      flex: 1;
+    }
+    .list-title {
+      font-size: 15px;
+      color: var(--black);
+      margin-bottom: 2px;
+    }
+    .list-title.checked {
+      text-decoration: line-through;
+      color: var(--neutral-600);
+    }
+
+    /* Screen 2: Biomarkers */
+    .filter-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 8px;
+    }
+    .filter-scroll::-webkit-scrollbar {
+      display: none;
+    }
+    .filter-chip {
+      padding: 8px 16px;
+      border: 1px solid var(--neutral-200);
+      border-radius: 4px;
+      font-size: 13px;
+      white-space: nowrap;
+      color: var(--neutral-800);
+      background-color: var(--white);
+    }
+    .filter-chip.active {
+      background-color: var(--primary);
+      color: var(--white);
+      border-color: var(--primary);
+    }
+
+    .chart-card {
+      padding: 20px;
+      padding-bottom: 16px;
+    }
+    .chart-container {
+      height: 140px;
+      width: 100%;
+      position: relative;
+      margin-top: 16px;
+    }
+
+    .biomarker-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--neutral-200);
+    }
+    .biomarker-row:last-child {
+      border-bottom: none;
+    }
+    .bio-name {
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .bio-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .bio-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .bio-unit {
+      color: var(--neutral-600);
+      font-size: 13px;
+      margin-left: 2px;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+    .dot-green { background-color: var(--secondary); }
+    .dot-grey { background-color: var(--accent-metal); }
+    .dot-blue-outline {
+      border: 1px solid var(--primary);
+      background-color: transparent;
+    }
+
+    /* Screen 3: Protocol */
+    .weekly-bar {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+    .day-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .day-segment {
+      width: 32px;
+      height: 4px;
+      background-color: var(--neutral-200);
+      border-radius: 2px;
+    }
+    .day-segment.done {
+      background-color: var(--primary);
+    }
+    .day-label {
+      font-size: 11px;
+      color: var(--neutral-600);
+    }
+    .day-label.active {
+      color: var(--black);
+      font-weight: 600;
+    }
+
+    .section-title {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--neutral-600);
+      margin-bottom: 12px;
+      margin-top: 8px;
+    }
+
+    /* Screen 4: Booking */
+    .step-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--neutral-600);
+      margin-bottom: 12px;
+      margin-top: 24px;
+    }
+    .step-label:first-child {
+      margin-top: 0;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .service-card {
+      border: 1px solid var(--neutral-200);
+      border-radius: 8px;
+      padding: 16px;
+      background-color: var(--white);
+    }
+    .service-card.selected {
+      border-color: var(--primary);
+      border-width: 1px;
+    }
+    .service-title {
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+    .service-desc {
+      font-size: 11px;
+      color: var(--neutral-600);
+    }
+
+    .prac-scroll {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    .prac-scroll::-webkit-scrollbar {
+      display: none;
+    }
+    .prac-card {
+      border: 1px solid var(--neutral-200);
+      border-radius: 8px;
+      padding: 12px 16px;
+      background-color: var(--white);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 200px;
+    }
+    .prac-card.selected {
+      border-color: var(--primary);
+    }
+    .prac-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--neutral-200);
+    }
+    .prac-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .calendar {
+      border: 1px solid var(--neutral-200);
+      border-radius: 8px;
+      padding: 16px;
+      background-color: var(--white);
+    }
+    .cal-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+      text-align: center;
+    }
+    .cal-day-name {
+      font-size: 11px;
+      color: var(--neutral-600);
+      margin-bottom: 8px;
+    }
+    .cal-day {
+      font-size: 13px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--black);
+    }
+    .cal-day.disabled {
+      color: var(--neutral-400);
+    }
+    .cal-day.selected {
+      background-color: var(--primary);
+      color: var(--white);
+      border-radius: 4px;
+    }
+
+    .time-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .time-chip {
+      border: 1px solid var(--neutral-200);
+      border-radius: 4px;
+      padding: 10px 0;
+      text-align: center;
+      font-size: 13px;
+      background-color: var(--white);
+    }
+    .time-chip.selected {
+      background-color: var(--primary);
+      color: var(--white);
+      border-color: var(--primary);
+    }
+
+    .bottom-action {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 16px;
+      background-color: var(--white);
+      border-top: 1px solid var(--neutral-200);
+      z-index: 20;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SCREEN 0: SPLASH -->
+  <div class="screen-wrapper">
+    <div class="screen bg-primary">
+      <div class="status-bar status-bar-white">
+        <span>9:41</span>
+        <div class="status-icons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 9.5C3.5 7 5.5 6 9 6C12.5 6 14.5 7 17 9.5M3 6.5C5 4.5 6.5 3.5 9 3.5C11.5 3.5 13 4.5 15 6.5M6 3.5C7 2.5 7.5 2 9 2C10.5 2 11 2.5 12 3.5M9 12.5C9.5 12.5 10 12 10 11.5C10 11 9.5 10.5 9 10.5C8.5 10.5 8 11 8 11.5C8 12 8.5 12.5 9 12.5Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 11H15C15.5523 11 16 10.5523 16 10V2C16 1.44772 15.5523 1 15 1H1C0.447715 1 0 1.44772 0 2V10C0 10.5523 0.447715 11 1 11Z" stroke="white" stroke-width="1.5"/><path d="M14 3V9H2V3H14Z" fill="white"/></svg>
+        </div>
+      </div>
+      <div class="splash-container">
+        <!-- SVG placeholders for marks using classes -->
+        <div style="display: flex; gap: 16px; justify-content: center; margin-bottom: 28px;">
+          <div class="splash-marks m-coil" style="margin-bottom: 0;">
+            <img src="assets/app-icon.png" alt="Mark" style="width:100%; height:100%; object-fit:contain; filter: brightness(0) invert(1);" onerror="this.style.display='none';">
+          </div>
+          <div class="splash-marks m-blade" style="margin-bottom: 0;">
+            <img src="assets/app-icon.png" alt="Mark" style="width:100%; height:100%; object-fit:contain; filter: brightness(0) invert(1);" onerror="this.style.display='none';">
+          </div>
+        </div>
+        <img src="assets/logotype-white.svg" alt="Syntera" class="splash-logo" onerror="this.outerHTML='<h1 style=\'color:white;\'>SYNTERA</h1>';">
+      </div>
+    </div>
+    <div class="screen-caption">Screen 0 — Splash</div>
+  </div>
+
+  <!-- SCREEN 1: DASHBOARD -->
+  <div class="screen-wrapper">
+    <div class="screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 9.5C3.5 7 5.5 6 9 6C12.5 6 14.5 7 17 9.5M3 6.5C5 4.5 6.5 3.5 9 3.5C11.5 3.5 13 4.5 15 6.5M6 3.5C7 2.5 7.5 2 9 2C10.5 2 11 2.5 12 3.5M9 12.5C9.5 12.5 10 12 10 11.5C10 11 9.5 10.5 9 10.5C8.5 10.5 8 11 8 11.5C8 12 8.5 12.5 9 12.5Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 11H15C15.5523 11 16 10.5523 16 10V2C16 1.44772 15.5523 1 15 1H1C0.447715 1 0 1.44772 0 2V10C0 10.5523 0.447715 11 1 11Z" stroke="black" stroke-width="1.5"/><path d="M14 3V9H2V3H14Z" fill="black"/></svg>
+        </div>
+      </div>
+
+      <div class="screen-content">
+        <div class="dash-header">
+          <div class="dash-greeting">Good morning, Fahad</div>
+          <img src="assets/app-icon.png" alt="Profile" class="profile-avatar" onerror="this.src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII='">
+        </div>
+
+        <div class="card card-dark hero-card">
+          <div class="hero-ring-container">
+            <svg width="160" height="160" viewBox="0 0 160 160">
+              <circle cx="80" cy="80" r="74" class="ring-dark-track" />
+              <!-- 82% of 465 (2*pi*r) = 381 -->
+              <circle cx="80" cy="80" r="74" class="ring-progress stroke-green" stroke-dasharray="465" stroke-dashoffset="84" />
+            </svg>
+            <div class="hero-score">
+              <div class="numeric-large">82</div>
+            </div>
+          </div>
+          <div class="data-label" style="color:var(--neutral-400)">HEALTHSPAN SCORE</div>
+          <div class="indicator">+3 this quarter</div>
+        </div>
+
+        <div class="grid-2x2">
+          <div class="card mini-ring-card">
+            <div class="mini-ring">
+              <svg width="48" height="48" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="21" class="ring-track" />
+                <!-- 88% of 132 = 116 -->
+                <circle cx="24" cy="24" r="21" class="ring-progress stroke-blue" stroke-dasharray="132" stroke-dashoffset="16" />
+              </svg>
+              <div class="mini-ring-score">88</div>
+            </div>
+            <div class="mini-ring-label">Metabolic</div>
+          </div>
+
+          <div class="card mini-ring-card">
+            <div class="mini-ring">
+              <svg width="48" height="48" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="21" class="ring-track" />
+                <!-- 74% of 132 = 98 -->
+                <circle cx="24" cy="24" r="21" class="ring-progress stroke-blue" stroke-dasharray="132" stroke-dashoffset="34" />
+              </svg>
+              <div class="mini-ring-score">74</div>
+            </div>
+            <div class="mini-ring-label">Sleep</div>
+          </div>
+
+          <div class="card mini-ring-card">
+            <div class="mini-ring">
+              <svg width="48" height="48" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="21" class="ring-track" />
+                <!-- 91% of 132 = 120 -->
+                <circle cx="24" cy="24" r="21" class="ring-progress stroke-blue" stroke-dasharray="132" stroke-dashoffset="12" />
+              </svg>
+              <div class="mini-ring-score">91</div>
+            </div>
+            <div class="mini-ring-label">Cardiovascular</div>
+          </div>
+
+          <div class="card mini-ring-card">
+            <div class="mini-ring">
+              <svg width="48" height="48" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="21" class="ring-track" />
+                <!-- 79% of 132 = 104 -->
+                <circle cx="24" cy="24" r="21" class="ring-progress stroke-blue" stroke-dasharray="132" stroke-dashoffset="28" />
+              </svg>
+              <div class="mini-ring-score">79</div>
+            </div>
+            <div class="mini-ring-label">Cognitive</div>
+          </div>
+        </div>
+
+        <div class="card" style="padding-bottom:8px; padding-top:12px;">
+          <div style="font-weight:500; font-size:15px; margin-bottom:4px;">Today's Protocol</div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">Zone 2 Cardio</div>
+              <div class="data-label">MOVEMENT • 45 MIN</div>
+            </div>
+          </div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">NMN + Resveratrol</div>
+              <div class="data-label">SUPPLEMENTATION • 500MG</div>
+            </div>
+          </div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">Red Light Therapy</div>
+              <div class="data-label">RECOVERY • 15 MIN</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:500; font-size:15px; margin-bottom:12px;">Next Appointment</div>
+          <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+            <div>
+              <div style="font-size:15px; margin-bottom:2px;">18 Oct 2026, 10:00 AM</div>
+              <div class="data-label">DR. SARAH AL-MULLA • LONGEVITY CONSULT</div>
+            </div>
+            <div style="color:var(--primary); font-size:13px; font-weight:500;">Reschedule</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="bottom-tab-bar">
+        <div class="tab active">
+          <svg><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span>Home</span>
+        </div>
+        <div class="tab">
+          <svg><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+          <span>Biomarkers</span>
+        </div>
+        <div class="tab">
+          <svg><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <span>Protocol</span>
+        </div>
+        <div class="tab">
+          <svg><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          <span>Book</span>
+        </div>
+        <div class="tab">
+          <svg><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <span>Profile</span>
+        </div>
+      </div>
+    </div>
+    <div class="screen-caption">Screen 1 — Dashboard</div>
+  </div>
+
+  <!-- SCREEN 2: BIOMARKERS -->
+  <div class="screen-wrapper">
+    <div class="screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 9.5C3.5 7 5.5 6 9 6C12.5 6 14.5 7 17 9.5M3 6.5C5 4.5 6.5 3.5 9 3.5C11.5 3.5 13 4.5 15 6.5M6 3.5C7 2.5 7.5 2 9 2C10.5 2 11 2.5 12 3.5M9 12.5C9.5 12.5 10 12 10 11.5C10 11 9.5 10.5 9 10.5C8.5 10.5 8 11 8 11.5C8 12 8.5 12.5 9 12.5Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 11H15C15.5523 11 16 10.5523 16 10V2C16 1.44772 15.5523 1 15 1H1C0.447715 1 0 1.44772 0 2V10C0 10.5523 0.447715 11 1 11Z" stroke="black" stroke-width="1.5"/><path d="M14 3V9H2V3H14Z" fill="black"/></svg>
+        </div>
+      </div>
+
+      <div class="screen-content">
+        <h1 class="heading">Biomarkers</h1>
+
+        <div class="filter-scroll">
+          <div class="filter-chip active">All</div>
+          <div class="filter-chip">Metabolic</div>
+          <div class="filter-chip">Hormonal</div>
+          <div class="filter-chip">Inflammatory</div>
+          <div class="filter-chip">Cardiovascular</div>
+        </div>
+
+        <div class="card chart-card">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div style="font-weight:500; font-size:15px;">ApoB Trend</div>
+            <div class="data-label">6 MONTHS</div>
+          </div>
+          <div class="chart-container">
+            <svg width="100%" height="100%" viewBox="0 0 300 140" preserveAspectRatio="none">
+              <!-- Gridlines -->
+              <line x1="0" y1="20" x2="300" y2="20" stroke="var(--neutral-200)" stroke-width="1" />
+              <line x1="0" y1="70" x2="300" y2="70" stroke="var(--neutral-200)" stroke-width="1" />
+              <line x1="0" y1="120" x2="300" y2="120" stroke="var(--neutral-200)" stroke-width="1" />
+              <!-- Optimal Range Band -->
+              <rect x="0" y="70" width="300" height="50" fill="var(--secondary-light)" opacity="0.3" />
+              <!-- Trend Line -->
+              <path d="M0,40 L50,60 L100,50 L150,90 L200,80 L250,105 L300,95" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linejoin="round" />
+            </svg>
+            <div style="display:flex; justify-content:space-between; margin-top:8px; font-size:11px; color:var(--neutral-600);">
+              <span>Oct</span>
+              <span>Nov</span>
+              <span>Dec</span>
+              <span>Jan</span>
+              <span>Feb</span>
+              <span>Mar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="padding: 0 20px;">
+          <div class="biomarker-row">
+            <div class="bio-name">ApoB</div>
+            <div class="bio-right">
+              <div><span class="bio-val">78</span><span class="bio-unit">mg/dL</span></div>
+              <div class="status-dot dot-green"></div>
+            </div>
+          </div>
+          <div class="biomarker-row">
+            <div class="bio-name">HbA1c</div>
+            <div class="bio-right">
+              <div><span class="bio-val">5.4</span><span class="bio-unit">%</span></div>
+              <div class="status-dot dot-green"></div>
+            </div>
+          </div>
+          <div class="biomarker-row">
+            <div class="bio-name">Fasting Insulin</div>
+            <div class="bio-right">
+              <div><span class="bio-val">6.2</span><span class="bio-unit">mIU/L</span></div>
+              <div class="status-dot dot-grey"></div>
+            </div>
+          </div>
+          <div class="biomarker-row">
+            <div class="bio-name">Testosterone (Free)</div>
+            <div class="bio-right">
+              <div><span class="bio-val">12.8</span><span class="bio-unit">pg/mL</span></div>
+              <div class="status-dot dot-grey"></div>
+            </div>
+          </div>
+          <div class="biomarker-row">
+            <div class="bio-name">hs-CRP</div>
+            <div class="bio-right">
+              <div><span class="bio-val">0.8</span><span class="bio-unit">mg/L</span></div>
+              <div class="status-dot dot-green"></div>
+            </div>
+          </div>
+          <div class="biomarker-row">
+            <div class="bio-name">Cortisol (AM)</div>
+            <div class="bio-right">
+              <div><span class="bio-val">--</span><span class="bio-unit">mcg/dL</span></div>
+              <div class="status-dot dot-blue-outline"></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center; font-size:12px; color:var(--neutral-600); margin-top:8px;">
+          Last panel: 12 March 2026
+        </div>
+
+      </div>
+
+      <div class="bottom-tab-bar">
+        <div class="tab">
+          <svg><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span>Home</span>
+        </div>
+        <div class="tab active">
+          <svg><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+          <span>Biomarkers</span>
+        </div>
+        <div class="tab">
+          <svg><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <span>Protocol</span>
+        </div>
+        <div class="tab">
+          <svg><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          <span>Book</span>
+        </div>
+        <div class="tab">
+          <svg><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <span>Profile</span>
+        </div>
+      </div>
+    </div>
+    <div class="screen-caption">Screen 2 — Biomarkers</div>
+  </div>
+
+  <!-- SCREEN 3: PROTOCOL -->
+  <div class="screen-wrapper">
+    <div class="screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 9.5C3.5 7 5.5 6 9 6C12.5 6 14.5 7 17 9.5M3 6.5C5 4.5 6.5 3.5 9 3.5C11.5 3.5 13 4.5 15 6.5M6 3.5C7 2.5 7.5 2 9 2C10.5 2 11 2.5 12 3.5M9 12.5C9.5 12.5 10 12 10 11.5C10 11 9.5 10.5 9 10.5C8.5 10.5 8 11 8 11.5C8 12 8.5 12.5 9 12.5Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 11H15C15.5523 11 16 10.5523 16 10V2C16 1.44772 15.5523 1 15 1H1C0.447715 1 0 1.44772 0 2V10C0 10.5523 0.447715 11 1 11Z" stroke="black" stroke-width="1.5"/><path d="M14 3V9H2V3H14Z" fill="black"/></svg>
+        </div>
+      </div>
+
+      <div class="screen-content white-bg">
+        <h1 class="heading">Today</h1>
+
+        <div class="weekly-bar">
+          <div class="day-col"><div class="day-segment done"></div><div class="day-label">M</div></div>
+          <div class="day-col"><div class="day-segment done"></div><div class="day-label">T</div></div>
+          <div class="day-col"><div class="day-segment done"></div><div class="day-label">W</div></div>
+          <div class="day-col"><div class="day-segment"></div><div class="day-label active">T</div></div>
+          <div class="day-col"><div class="day-segment"></div><div class="day-label">F</div></div>
+          <div class="day-col"><div class="day-segment"></div><div class="day-label">S</div></div>
+          <div class="day-col"><div class="day-segment"></div><div class="day-label">S</div></div>
+        </div>
+
+        <div>
+          <div class="section-title">Movement</div>
+          <div class="list-row">
+            <div class="checkbox-circle checkbox-checked">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M10 3L4.5 8.5L2 6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="list-content">
+              <div class="list-title checked">Morning Mobility</div>
+              <div class="data-label">10 MIN</div>
+            </div>
+          </div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">Zone 2 Cardio</div>
+              <div class="data-label">45 MIN</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">Nutrition</div>
+          <div class="list-row">
+            <div class="checkbox-circle checkbox-checked">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M10 3L4.5 8.5L2 6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="list-content">
+              <div class="list-title checked">Fasting Window Ends</div>
+              <div class="data-label">12:00 PM</div>
+            </div>
+          </div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">Protein Target (150g)</div>
+              <div class="data-label">DAILY</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">Sleep</div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">Blue Light Blocking</div>
+              <div class="data-label">8:30 PM</div>
+            </div>
+          </div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">In Bed</div>
+              <div class="data-label">10:00 PM</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">Supplementation</div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">NMN + Resveratrol</div>
+              <div class="data-label">500MG AM</div>
+            </div>
+          </div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">Omega-3 EPA/DHA</div>
+              <div class="data-label">2000MG PM</div>
+            </div>
+          </div>
+          <div class="list-row">
+            <div class="checkbox-circle"></div>
+            <div class="list-content">
+              <div class="list-title">Magnesium L-Threonate</div>
+              <div class="data-label">150MG BEDTIME</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="bottom-tab-bar">
+        <div class="tab">
+          <svg><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span>Home</span>
+        </div>
+        <div class="tab">
+          <svg><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+          <span>Biomarkers</span>
+        </div>
+        <div class="tab active">
+          <svg><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <span>Protocol</span>
+        </div>
+        <div class="tab">
+          <svg><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          <span>Book</span>
+        </div>
+        <div class="tab">
+          <svg><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <span>Profile</span>
+        </div>
+      </div>
+    </div>
+    <div class="screen-caption">Screen 3 — Protocol</div>
+  </div>
+
+  <!-- SCREEN 4: BOOKING -->
+  <div class="screen-wrapper">
+    <div class="screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="status-icons">
+          <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 9.5C3.5 7 5.5 6 9 6C12.5 6 14.5 7 17 9.5M3 6.5C5 4.5 6.5 3.5 9 3.5C11.5 3.5 13 4.5 15 6.5M6 3.5C7 2.5 7.5 2 9 2C10.5 2 11 2.5 12 3.5M9 12.5C9.5 12.5 10 12 10 11.5C10 11 9.5 10.5 9 10.5C8.5 10.5 8 11 8 11.5C8 12 8.5 12.5 9 12.5Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M1 11H15C15.5523 11 16 10.5523 16 10V2C16 1.44772 15.5523 1 15 1H1C0.447715 1 0 1.44772 0 2V10C0 10.5523 0.447715 11 1 11Z" stroke="black" stroke-width="1.5"/><path d="M14 3V9H2V3H14Z" fill="black"/></svg>
+        </div>
+      </div>
+
+      <div class="screen-content" style="padding-bottom:120px;">
+        <h1 class="heading">Book Appointment</h1>
+
+        <div class="step-label">1. SELECT SERVICE</div>
+        <div class="service-grid">
+          <div class="service-card selected">
+            <div class="service-title">Longevity Consult</div>
+            <div class="service-desc">45 min • Review plan</div>
+          </div>
+          <div class="service-card">
+            <div class="service-title">Blood Draw</div>
+            <div class="service-desc">15 min • Lab panel</div>
+          </div>
+          <div class="service-card">
+            <div class="service-title">DEXA Scan</div>
+            <div class="service-desc">30 min • Body comp</div>
+          </div>
+          <div class="service-card">
+            <div class="service-title">VO2 Max Test</div>
+            <div class="service-desc">60 min • Fitness</div>
+          </div>
+        </div>
+
+        <div class="step-label">2. PRACTITIONER</div>
+        <div class="prac-scroll">
+          <div class="prac-card selected">
+            <div class="prac-avatar"></div>
+            <div class="prac-info">
+              <div style="font-size:13px; font-weight:500;">Dr. S. Al-Mulla</div>
+              <div style="font-size:11px; color:var(--neutral-600);">Longevity MD</div>
+            </div>
+          </div>
+          <div class="prac-card">
+            <div class="prac-avatar"></div>
+            <div class="prac-info">
+              <div style="font-size:13px; font-weight:500;">Dr. K. Hassan</div>
+              <div style="font-size:11px; color:var(--neutral-600);">Endocrinologist</div>
+            </div>
+          </div>
+          <div class="prac-card">
+            <div class="prac-avatar"></div>
+            <div class="prac-info">
+              <div style="font-size:13px; font-weight:500;">Any Available</div>
+              <div style="font-size:11px; color:var(--neutral-600);">Next open slot</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="step-label">3. DATE</div>
+        <div class="calendar">
+          <div class="cal-header">
+            <span>October 2026</span>
+            <div style="display:flex; gap:16px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </div>
+          </div>
+          <div class="cal-grid">
+            <div class="cal-day-name">M</div><div class="cal-day-name">T</div><div class="cal-day-name">W</div><div class="cal-day-name">T</div><div class="cal-day-name">F</div><div class="cal-day-name">S</div><div class="cal-day-name">S</div>
+            <div class="cal-day disabled">28</div><div class="cal-day disabled">29</div><div class="cal-day disabled">30</div><div class="cal-day disabled">1</div><div class="cal-day">2</div><div class="cal-day">3</div><div class="cal-day">4</div>
+            <div class="cal-day">5</div><div class="cal-day">6</div><div class="cal-day">7</div><div class="cal-day">8</div><div class="cal-day">9</div><div class="cal-day">10</div><div class="cal-day">11</div>
+            <div class="cal-day">12</div><div class="cal-day">13</div><div class="cal-day">14</div><div class="cal-day">15</div><div class="cal-day">16</div><div class="cal-day">17</div><div class="cal-day selected">18</div>
+            <div class="cal-day">19</div><div class="cal-day">20</div><div class="cal-day">21</div><div class="cal-day">22</div><div class="cal-day">23</div><div class="cal-day">24</div><div class="cal-day">25</div>
+          </div>
+        </div>
+
+        <div class="step-label">4. TIME</div>
+        <div class="time-grid">
+          <div class="time-chip">09:00 AM</div>
+          <div class="time-chip selected">10:00 AM</div>
+          <div class="time-chip">11:30 AM</div>
+          <div class="time-chip">01:00 PM</div>
+          <div class="time-chip">02:30 PM</div>
+          <div class="time-chip">04:00 PM</div>
+        </div>
+
+      </div>
+
+      <div class="bottom-action">
+        <button class="btn-primary">Confirm Booking</button>
+      </div>
+
+      <div class="bottom-tab-bar" style="z-index: 5;">
+        <!-- Hidden behind bottom action -->
+      </div>
+    </div>
+    <div class="screen-caption">Screen 4 — Booking</div>
+  </div>
+
+</body>
+</html>
